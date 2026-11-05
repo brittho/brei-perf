@@ -53,3 +53,8 @@ Run the publisher
 ros2 run py_imgpubsub img_publisher
 ```
 Open your web browser and navigate to the IP address displayed in the subscriber node terminal (e.g., `http://<ip_address>:8080`).
+
+
+### Engineering Notes
+
+- [Debugging the Raspberry Pi Camera-to-ROS 2 Pipeline](docs/camera-pipeline-debugging.md)
