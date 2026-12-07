@@ -1,6 +1,6 @@
 # Brei Architecture
 
-Brei is a robotic computing platform designed around multiple computing elements. Brei provides infrastructure for developing and evaluating robotic workloads across heterogeneous computing devices.
+**Brei is a robotic computing platform** designed around multiple computing elements. Brei provides infrastructure for developing and evaluating robotic workloads across heterogeneous computing devices.
 
 ## Overview
 
@@ -30,7 +30,7 @@ The distributed ROS 2 graph spans heterogeneous compute platforms, including a R
 
 ## 2. Physical and operating-system interfaces
 
-The embodied node uses a PiDog chassis and SunFounder Robot HAT, with camera, inertial, ultrasonic and touch sensing. The platform exposes several fundamentally different data paths:
+The platform exposes several fundamentally different data paths:
 
 | Subsystem | Interface and software boundary |
 | --- | --- |
@@ -39,6 +39,8 @@ The embodied node uses a PiDog chassis and SunFounder Robot HAT, with camera, in
 | Ultrasonic and touch | RP1 GPIO → character-device interface → Python hardware adapter |
 | Actuation | Robot HAT servo interface → local motion software |
 | Audio | I²S soundcard → ALSA PCM/mixer → user-space audio routing |
+
+> Mechanical platform: The current prototype uses a SunFounder PiDog chassis and Robot HAT V5 as its physical testbed.
 
 The operating-system work includes device-tree configuration, non-root device access, source builds of native camera libraries, and adaptation of vendor Python packages to Ubuntu. These interfaces are detailed in [the hardware report](02-embedded-hardware-integration.md) and [camera report](03-camera-pipeline.md).
 
