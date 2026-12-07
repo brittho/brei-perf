@@ -2,11 +2,13 @@
 
 **Britt Ho · Brei Robotics™ · 2025–present**
 
-Brei is a distributed robotic computing platform built around a quadruped, with an emphasis on hardware–software co-design for perception, embedded control and accelerated inference. The architecture separates physical I/O from computationally intensive workloads so that sensing, communication and execution can be characterized independently.
-
-The Raspberry Pi 5 (16 GB) serves as the embodied sensing and actuation node. An Apple M1 Max host participates in the ROS 2 Jazzy network through Pixi/RoboStack. The NVIDIA Jetson Orin Nano serves as the accelerator development platform, with integration into the distributed ROS graph planned after selection of the deployment stack.
+**Brei is a distributed robotic computing platform** built with an emphasis on system-level hardware–software co-design for perception, embedded control and accelerated inference. The architecture separates physical I/O from computationally intensive workloads so that sensing, communication and execution can be characterized independently.
 
 <img width="50%" alt="arch" src="https://github.com/user-attachments/assets/8ed9ec90-7bfc-4444-b356-6acf22c6ae23" />
+
+**Fig 1:** The Raspberry Pi 5 serves as the embodied sensing and actuation node, communicating with an Apple M1 Max host via ROS 2 Jazzy and Cyclone DDS. The NVIDIA Jetson Orin Nano serves as the accelerator development node, with integration into the distributed ROS graph pending selection of the deployment stack.
+
+> The current development focuses on embedded systems and compute architecture, using a commercial quadruped as the physical testbed.
 
 ## Engineering reports
 
