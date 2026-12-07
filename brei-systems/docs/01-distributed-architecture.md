@@ -27,7 +27,7 @@ Brei provides a physical testbed to investigate RQs such as:
 
 ## 2. Physical and operating-system interfaces
 
-<img width="65%" alt="image" src="https://github.com/user-attachments/assets/eea15886-555a-4c17-9b47-88bc4439ee72" />
+<img width="65%" alt="data-paths" src="https://github.com/user-attachments/assets/a87644a6-5bcf-4f19-a636-5704de854b4f" />
 
 **Fig. 2:** The platform exposes different data paths.
 
