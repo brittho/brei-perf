@@ -18,9 +18,8 @@ The Raspberry Pi 5 (16 GB) serves as the embodied sensing and actuation node. An
 | [04 — Distributed middleware and synchronization](docs/04-distributed-middleware.md) | ROS 2, DDS, multicast, ARM64 interoperability and clock synchronization |
 | [05 — Jetson accelerator platform](docs/05-jetson-accelerator-platform.md) | JetPack, CUDA, runtime dependencies, ELF linking and deployment options |
 
+> The main Brei implementation is maintained privately. These technical reports describe selected engineering work and interfaces.
 ## Related research
 
 - [brei-perf](https://github.com/brittho/brei-perf): Sensor Fusion PoC, a benchmarking framework for comparing EKF-based estimation and spatiotemporal k-nearest neighbors (ST-kNN) for missing-data reconstruction across heterogeneous sensor streams.
 - [tensorrt-topology-fusion](https://github.com/brittho/tensorrt-topology-fusion): Independent GPU inference study on how graph topology affects TensorRT operator fusion and CUDA execution on Jetson.
-
-The main Brei implementation is maintained privately. These technical reports describe selected engineering work and interfaces.
