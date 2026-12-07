@@ -1,10 +1,10 @@
-# Brei: Architecture of a Heterogeneous Robotic Computing Platform
+# Brei Architecture
 
-**Britt Ho | Embedded systems · Distributed robotics · Hardware–software co-design**
+Brei is a robotic computing platform designed around multiple computing elements. Brei provides infrastructure for developing and evaluating robotic workloads across heterogeneous computing devices.
 
 ## Overview
 
-**Problem statement:** Brei is a quadruped robotics platform designed around multiple computing elements rather than a single onboard processor. Its central architectural problem is coordinating sensor acquisition, physical control and computationally intensive perception across heterogeneous devices with different operating systems, accelerator capabilities and resource constraints.
+**Problem statement:** Its central architectural problem is coordinating sensor acquisition, physical control and computationally intensive perception across heterogeneous devices with different operating systems, accelerator capabilities and resource constraints.
 
 Brei provides a physical testbed to investigate RQs such as:
 - How should computational workloads be partitioned across heterogeneous computing platforms?
