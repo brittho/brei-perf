@@ -1,6 +1,6 @@
 # Brei | Heterogeneous Embedded Robotics
 
-**Britt Ho · Independent R&D · 2025–present**
+**Britt Ho · Brei Robotics™ · 2025–present**
 
 Brei is a distributed robotic computing platform built around a quadruped, with an emphasis on hardware–software co-design for perception, embedded control and accelerated inference. The architecture separates physical I/O from computationally intensive workloads so that sensing, communication and execution can be characterized independently.
 
