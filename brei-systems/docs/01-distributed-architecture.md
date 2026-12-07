@@ -27,8 +27,9 @@ Brei provides a physical testbed to investigate RQs such as:
 
 ## 2. Physical and operating-system interfaces
 
-The platform exposes several fundamentally different data paths:
-<img width="70=%" alt="image" src="https://github.com/user-attachments/assets/eea15886-555a-4c17-9b47-88bc4439ee72" />
+<img width="65%" alt="image" src="https://github.com/user-attachments/assets/eea15886-555a-4c17-9b47-88bc4439ee72" />
+
+**Fig. 2:** The platform exposes different data paths.
 
 | Subsystem | Interface and software boundary |
 | --- | --- |
