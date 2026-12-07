@@ -6,20 +6,27 @@
 
 **Problem statement:** Brei is a quadruped robotics platform designed around multiple computing elements rather than a single onboard processor. Its central architectural problem is coordinating sensor acquisition, physical control and computationally intensive perception across heterogeneous devices with different operating systems, accelerator capabilities and resource constraints.
 
-**Compute architecture:** The Raspberry Pi 5 handles the embodied hardware interface, while the Jetson Orin Nano provides a development target for accelerated inference and higher-level computation. An Apple Silicon workstation participates in the distributed ROS environment and supports visualization, development and experimentation.
+Brei provides a physical testbed to investigate RQs such as:
+- How should computational workloads be partitioned across heterogeneous computing platforms?
+- Under what conditions do the performance gains of GPU acceleration outweigh communication and data transfer overhead?
+- How do workload placement and scheduling affect end-to-end perception and control latency?
+- How do memory movement, power budgets, and thermal constraints influence performance and energy efficiency?
+- How can asynchronous sensor streams be processed and fused efficiently under temporal misalignment, communication jitter, and sensor dropouts?
 
 ## 1. Compute architecture
+
+The distributed ROS 2 graph spans heterogeneous compute platforms, including a Raspberry Pi 5 for hardware interfacing, a Jetson Orin Nano for accelerated inference, and an Apple M1 Max workstation for visualization, development and experimentation.
 
 | Element | Platform | Responsibility |
 | --- | --- | --- |
 | Embodied sensing and actuation node | Raspberry Pi 5, 16 GB RAM; Ubuntu 24.04; ROS 2 Jazzy | Sensor acquisition, hardware abstraction, actuator interface and local execution |
-| Accelerator node | Jetson Orin Nano; JetPack 6.2.1 / Jetson Linux R36.4.4 | GPU inference and computationally intensive perception; standalone experiments |
 | Host compute node | Apple M1 Max; macOS; Pixi/RoboStack ROS 2 Jazzy | Development, distributed processing, visualization and experiment orchestration |
+| Accelerator node | Jetson Orin Nano; JetPack 6.2.1 / Jetson Linux R36.4.4 | GPU inference and computationally intensive perception; standalone experiments |
 | Expansion target | Jetson AGX-class system | Potential higher-capacity accelerator node |
 
 <img width="100%" alt="arch-diagram" src="https://github.com/user-attachments/assets/39e8b031-9129-4944-bfaa-f81de2451667" />
 
-Solid links denote the existing robot/host architecture and physical interfaces; dashed links describe the intended expansion. The Pi and macOS host communicate using Jazzy. The Jetson has been configured and exercised independently.
+> **Fig 1:** Solid links represent existing communication paths and physical interfaces; dashed links indicate planned expansion. The Raspberry Pi and macOS host communicate via ROS 2 Jazzy using Cyclone DDS as the RMW implementation, with clocks synchronized via chrony (NTP). The Jetson Orin Nano has been independently configured and evaluated.
 
 ## 2. Physical and operating-system interfaces
 
