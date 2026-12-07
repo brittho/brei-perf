@@ -17,15 +17,8 @@
 | Host compute node | Apple M1 Max; macOS; Pixi/RoboStack ROS 2 Jazzy | Development, distributed processing, visualization and experiment orchestration |
 | Expansion target | Jetson AGX-class system | Potential higher-capacity accelerator node |
 
-```mermaid
-flowchart LR
-    S["Camera / IMU / ultrasonic / touch"] --> P["Raspberry Pi 5 — embodied node"]
-    P --> A["Robot HAT / servo actuators"]
-    P <-->|"ROS 2 Jazzy / DDS over Wi-Fi"| M["macOS / M1 Max"]
-    P -.->|"Planned ROS integration"| J["Jetson Orin Nano"]
-    M -.->|"Planned ROS integration"| J
-    J -.-> X["Future AGX-class compute"]
-```
+<img width="100%" alt="arch-diagram" src="https://github.com/user-attachments/assets/4b4467e5-ae7b-43ce-8f8a-43ecc23cd98f" />
+
 
 Solid links denote the existing robot/host architecture and physical interfaces; dashed links describe the intended expansion. The Pi and macOS host communicate using Jazzy. The Jetson has been configured and exercised independently.
 
