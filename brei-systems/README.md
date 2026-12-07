@@ -6,7 +6,7 @@ Brei is a distributed robotic computing platform built around a quadruped, with 
 
 The Raspberry Pi 5 (16 GB) serves as the embodied sensing and actuation node. An Apple M1 Max host participates in the ROS 2 Jazzy network through Pixi/RoboStack. The NVIDIA Jetson Orin Nano serves as the accelerator development platform, with integration into the distributed ROS graph planned after selection of the deployment stack.
 
-<img width="70%" alt="arch" src="https://github.com/user-attachments/assets/8ed9ec90-7bfc-4444-b356-6acf22c6ae23" />
+<img width="60%" height="625" alt="arch" src="https://github.com/user-attachments/assets/8ed9ec90-7bfc-4444-b356-6acf22c6ae23" />
 
 ## Engineering reports
 
