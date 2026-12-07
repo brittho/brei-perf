@@ -4,9 +4,9 @@
 
 ## Overview
 
-Brei is a quadruped robotics platform designed around multiple computing elements rather than a single onboard processor. Its central architectural problem is coordinating sensor acquisition, physical control and computationally intensive perception across heterogeneous devices with different operating systems, accelerator capabilities and resource constraints.
+**Problem statement:** Brei is a quadruped robotics platform designed around multiple computing elements rather than a single onboard processor. Its central architectural problem is coordinating sensor acquisition, physical control and computationally intensive perception across heterogeneous devices with different operating systems, accelerator capabilities and resource constraints.
 
-The Raspberry Pi 5 handles the embodied hardware interface, while the Jetson Orin Nano provides a development target for accelerated inference and higher-level computation. An Apple Silicon workstation participates in the distributed ROS environment and supports visualization, development and experimentation.
+**Compute architecture:** The Raspberry Pi 5 handles the embodied hardware interface, while the Jetson Orin Nano provides a development target for accelerated inference and higher-level computation. An Apple Silicon workstation participates in the distributed ROS environment and supports visualization, development and experimentation.
 
 ## 1. Compute architecture
 
