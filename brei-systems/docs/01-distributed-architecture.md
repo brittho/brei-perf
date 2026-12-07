@@ -15,18 +15,20 @@ Brei provides a physical testbed to investigate RQs such as:
 
 ## 1. Compute architecture
 
-The distributed ROS 2 graph spans heterogeneous compute platforms, including a Raspberry Pi 5 for hardware interfacing, a Jetson Orin Nano for accelerated inference, and an Apple M1 Max workstation for visualization, development and experimentation.
-
-| Element | Platform | Responsibility |
-| --- | --- | --- |
-| Embodied sensing and actuation node | Raspberry Pi 5, 16 GB RAM; Ubuntu 24.04; ROS 2 Jazzy | Sensor acquisition, hardware abstraction, actuator interface and local execution |
-| Host compute node | Apple M1 Max; macOS; Pixi/RoboStack ROS 2 Jazzy | Development, distributed processing, visualization and experiment orchestration |
-| Accelerator node | Jetson Orin Nano; JetPack 6.2.1 / Jetson Linux R36.4.4 | GPU inference and computationally intensive perception; standalone experiments |
-| Expansion target | Jetson AGX-class system | Potential higher-capacity accelerator node |
+The distributed ROS 2 graph spans heterogeneous compute nodes.
 
 <img width="100%" alt="arch-diagram" src="https://github.com/user-attachments/assets/39e8b031-9129-4944-bfaa-f81de2451667" />
 
-> **Fig 1:** Solid links represent existing communication paths and physical interfaces; dashed links indicate planned expansion. The Raspberry Pi and macOS host communicate via ROS 2 Jazzy using Cyclone DDS as the RMW implementation, with clocks synchronized via chrony (NTP). The Jetson Orin Nano has been independently configured and evaluated.
+**Fig 1:** Solid links represent existing communication paths and physical interfaces. The Raspberry Pi and macOS host communicate via ROS 2 Jazzy using Cyclone DDS as the RMW implementation, with clocks synchronized via chrony (NTP).
+
+> The Jetson Orin Nano has been independently configured and evaluated.
+
+| Element | Platform | Responsibility |
+| --- | --- | --- |
+| Embodied sensing and actuation node | Raspberry Pi 5, 16 GB RAM; Ubuntu 24.04; ROS 2 Jazzy | Hardware interfacing: Sensor acquisition, hardware abstraction, actuator interface and local execution |
+| Host compute node | Apple M1 Max; macOS; Pixi/RoboStack ROS 2 Jazzy | Workstation: Development, distributed processing, visualization and experiment orchestration |
+| Accelerator node | Jetson Orin Nano; JetPack 6.2.1 / Jetson Linux R36.4.4 | Accelerated inference: GPU inference and computationally intensive perception; standalone experiments |
+| Expansion target | Jetson AGX-class system | Potential higher-capacity accelerator node |
 
 ## 2. Physical and operating-system interfaces
 
@@ -46,7 +48,7 @@ The operating-system work includes device-tree configuration, non-root device ac
 
 ## 3. Distributed execution model
 
-The Pi and Mac share a ROS 2 Jazzy middleware environment despite different OS package managers. The Pi uses native Ubuntu packages and the Mac uses a Pixi-managed RoboStack environment. DDS provides discovery and topic transport across the Wi-Fi network.
+The Pi and Mac share a ROS 2 Jazzy middleware environment despite different OS package managers, native Ubuntu packages versus a Pixi-managed RoboStack environment. DDS provides discovery and topic transport across the Wi-Fi network.
 
 Camera, IMU and ultrasonic publishers provide the acquisition side of the sensor-processing architecture. Keeping acquisition close to the physical interfaces allows remote compute to operate on structured messages rather than depend on direct access to device files.
 
@@ -54,7 +56,7 @@ An intended design principle is to keep time-sensitive hardware actions local an
 
 ## 4. Jetson deployment decision
 
-The Orin Nano runs the JetPack 6.2.1 stack, whose Ubuntu 22.04 userspace aligns with ROS 2 Humble, whereas the Pi runs Ubuntu 24.04 and Jazzy. Rather than force a premature platform-wide choice, I developed and tested the accelerator environment separately.
+The Orin Nano runs the JetPack 6.2.1 stack, whose recommended Ubuntu 22.04 userspace is the primary supported OS for ROS 2 Humble  ROS 2 Humble, whereas the Pi and MacOS host nodes runs Ubuntu 24.04 and Jazzy, the more recent ROS 2 LTS release. Rather than force a premature platform-wide choice, I developed and tested the accelerator environment separately.
 
 The main options are a native Humble environment, a compatible Jazzy container, or a custom Jazzy build. Each affects dependency management, GPU driver/runtime compatibility and middleware interoperability. The [Jetson report](05-jetson-accelerator-platform.md) discusses these tradeoffs.
 
