@@ -15,7 +15,7 @@
 | Report | Focus |
 | --- | --- |
 | [01 — Distributed architecture](docs/01-distributed-architecture.md) | Compute partitioning, hardware interfaces and deployment strategy |
-| [02 — Embedded hardware integration](docs/02-embedded-hardware-integration.md) | RP1 GPIO, I²C, device tree, I²S audio and Linux hardware abstraction |
+| [02 — Embedded hardware integration](docs/02-embedded-hw-integration.md) | RP1 GPIO, I²C, device tree, I²S audio and Linux hardware abstraction |
 | [03 — Camera acquisition and image transport](docs/03-camera-pipeline.md) | CSI, PiSP, libcamera, GStreamer, native builds and ROS image publication |
 | [04 — Distributed middleware and synchronization](docs/04-distributed-middleware.md) | ROS 2, DDS, multicast, ARM64 interoperability and clock synchronization |
 | [05 — Jetson accelerator platform](docs/05-jetson-accelerator-platform.md) | JetPack, CUDA, runtime dependencies, ELF linking and deployment options |
