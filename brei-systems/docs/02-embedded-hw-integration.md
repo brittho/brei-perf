@@ -6,6 +6,11 @@ Migrating the PiDog hardware from Raspberry Pi OS to Ubuntu 24.04 required adapt
 
 ## 1. RP1 GPIO controller selection
 
+<img width="20%" alt="ultrasonic" src="https://github.com/user-attachments/assets/6cd43397-b9d9-44ff-b42f-8ff7819dd272" />
+<img width="21.65%" alt="touch-switch" src="https://github.com/user-attachments/assets/db3df25f-aa6f-4edf-88ab-b17fb0d5ef57" />
+
+**Fig. 1:** Ultrasonic Sensor (HC-SR04) and Dual Touch Sensor (2 x `TTP223` touch sensor ICs)
+
 Touch and ultrasonic sensing failed because the `robot_hat` lgpio backend opened the wrong GPIO controller. `gpiodetect` identified SoC controllers at `gpiochip0`–`gpiochip3` and the 54-line RP1 controller at `gpiochip4`.
 
 Direct `pinctrl` and `gpioget` tests confirmed active-low touch inputs:
@@ -44,9 +49,9 @@ This preserves access to distribution-provided bindings without requiring system
 
 ## 4. I²S audio
 
-<img width="3340" height="618" alt="image" src="https://github.com/user-attachments/assets/34e13f3c-c155-45d9-8cf1-e385aeb6e424" />
+<img width="90%" alt="image" src="https://github.com/user-attachments/assets/34e13f3c-c155-45d9-8cf1-e385aeb6e424" />
 
-**Fig. 1:** I²S audio stack.
+**Fig. 2:** I²S audio stack.
 
 | Layer | Configuration / diagnostic |
 | --- | --- |
