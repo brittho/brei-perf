@@ -23,7 +23,7 @@ Brei provides a physical testbed to investigate RQs such as:
 | Accelerator | Jetson Orin Nano | JetPack 6.2.1,  L4T R36.4.4 | Accelerated inference: GPU inference, perception, standalone experiments |
 | Expansion | Jetson AGX-class | TBD | Potential higher-capacity accelerator node |
 
-## 2. Physical and OS interfaces
+## 2. Embodied node
 
 <img width="65%" alt="data-paths" src="https://github.com/user-attachments/assets/7cb30db9-8b20-4450-9c80-abbee10a0ed6" />
 
