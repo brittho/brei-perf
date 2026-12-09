@@ -1,8 +1,6 @@
-# brei-systems
+## brei-systems
 
-**Britt Ho · Brei Robotics · 2025–present**
-
-**Brei is a heterogeneous embedded robotic computing platform** focused on system-level hardware–software co-design for perception, embedded control, and accelerated inference. Its distributed architecture separates physical I/O from compute-intensive workloads to enable independent characterization of sensing, communication and execution.
+Brei is a heterogeneous embedded robotic computing platform focused on system-level hardware–software co-design for perception, embedded control, and accelerated inference. Its distributed architecture separates physical I/O from compute-intensive workloads to enable independent characterization of sensing, communication and execution.
 
 <img width="50%" alt="arch" src="https://github.com/user-attachments/assets/8ed9ec90-7bfc-4444-b356-6acf22c6ae23" />
 
@@ -10,7 +8,7 @@
 
 > A commercial quadruped serves as the current physical testbed.
 
-## Engineering reports
+## Engineering notes
 
 | Report | Focus |
 | --- | --- |
@@ -25,3 +23,5 @@
 
 - [brei-perf](https://github.com/brittho/brei-perf): Sensor Fusion PoC, a benchmarking framework for comparing EKF-based estimation and spatiotemporal k-nearest neighbors (ST-kNN) for missing-data reconstruction across heterogeneous sensor streams.
 - [tensorrt-topology-fusion](https://github.com/brittho/tensorrt-topology-fusion): Independent GPU inference study on how graph topology affects TensorRT operator fusion and CUDA execution on Jetson.
+
+> Britt Ho · Brei Robotics
