@@ -1,8 +1,8 @@
-# Brei | Heterogeneous Embedded Robotics
+# brei-systems
 
-**Britt Ho · Brei Robotics™ · 2025–present**
+**Britt Ho · Brei Robotics · 2025–present**
 
-**Brei is a distributed robotic computing platform** focused on system-level hardware–software co-design for perception, embedded control and accelerated inference. Its architecture separates physical I/O from compute-intensive workloads to enable independent characterization of sensing, communication and execution.
+**Brei is a heterogeneous embedded robotic computing platform** focused on system-level hardware–software co-design for perception, embedded control, and accelerated inference. Its distributed architecture separates physical I/O from compute-intensive workloads to enable independent characterization of sensing, communication and execution.
 
 <img width="50%" alt="arch" src="https://github.com/user-attachments/assets/8ed9ec90-7bfc-4444-b356-6acf22c6ae23" />
 
