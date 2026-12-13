@@ -1,6 +1,6 @@
 # Embedded Hardware Integration
 
-**Britt Ho | Linux device interfaces · RP1 · I²C · I²S**
+**Relevant topics:** Linux device interfaces · RP1 · I²C · I²S
 
 Migrating the PiDog hardware from Raspberry Pi OS to Ubuntu 24.04 required adapting vendor libraries, device permissions and peripheral initialization for ROS 2 userspace processes.
 
