@@ -39,7 +39,7 @@ Brei provides a physical testbed to investigate RQs such as:
 
 > Physical testbed: SunFounder PiDog chassis and Robot HAT V5.
 
-The operating-system work includes device-tree configuration, non-root device access, source builds of native camera libraries, and adaptation of vendor Python packages to Ubuntu. These interfaces are detailed in [the hardware report](02-embedded-hardware-integration.md) and [camera report](03-camera-pipeline.md).
+The operating-system work includes device-tree configuration, non-root device access, source builds of native camera libraries, and adaptation of vendor Python packages to Ubuntu. These interfaces are detailed in [the hardware report](02-embedded-hw-integration.md) and [camera report](03-camera-pipeline.md).
 
 ## 3. Distributed execution model
 **Scope:** workload placement, communication, and local actuation versus remote inference.
